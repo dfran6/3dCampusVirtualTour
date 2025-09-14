@@ -52,7 +52,6 @@ LM.onProgress = (Loaded, total) => {
       : "Almost ready...";
   document.getElementById("count").innerText = status + " " + count + "%";
   console.log(count);
-  console.log(Loaded, "..loaded");
 };
 LM.onLoad = function () {
   console.log(item);
@@ -104,8 +103,6 @@ loader.load(
       ) {
         planeTrees.push(child);
       }
-
-      // console.log(child.name);
     });
 
     // Populate collisionObjects with scene objects
@@ -117,23 +114,14 @@ loader.load(
       if (child.isMesh) {
         collisionObjects.push(child);
       }
-      // if (child.name == "mainbuilding") {
-      //   console.log(child.name);
-      //   fb1Model = child;
-      // }
     });
-    // console.log(model);
 
     //for my infoBlocks
     model.traverse((child) => {
       if (child.name.includes("Block")) {
-        // console.log(child.name);
-
         infoBlocks.push(child);
       }
       if (child.name.includes("placeHolder")) {
-        console.log(child.name);
-
         hidePlaceholder.push(child);
       }
     });
@@ -181,7 +169,6 @@ loader2.load(
     //fb1_innerStuff
     fb1Inner = model;
 
-    console.log(fb1Inner);
     scene.add(model);
   },
   undefined,
@@ -214,7 +201,6 @@ loader3.load(
         collisionObjects.push(child);
       }
     });
-    console.log(model1);
 
     scene.add(model1);
   },
@@ -310,7 +296,6 @@ loader6.load(
       }
 
       if (child.name == "mainbuilding") {
-        console.log(child.name);
         fb1Model = child;
       }
     });
@@ -688,8 +673,8 @@ document.querySelector("#increaseSpeed").addEventListener("click", () => {
     document.querySelector("#increaseSpeed").innerText = "x" + x;
   }
   console.log(movementSpeed);
-  console.log(camera.rotation);
-  console.log(camera.position);
+  // console.log(camera.rotation);
+  // console.log(camera.position);
 });
 const keys = {};
 
@@ -875,7 +860,6 @@ const animate = () => {
       // Only draw the path if we haven't reached the destination yet
       drawPathToDestination(currentDestination);
     }
-    // console.log("currentDestination", currentDestination);
     if (walking) {
       if (!walkSound.isPlaying) {
         walkSound.play();
@@ -1086,7 +1070,6 @@ const startGame = () => {
 
 document.querySelector("#close").addEventListener("click", () => {
   document.querySelector(".page").style.display = "none";
-  console.log("working");
 });
 
 const searchInput = document.getElementById("search");
@@ -1115,7 +1098,6 @@ const locations = [
 
 // Replace all individual building click handlers with this single function
 function handleBuildingClick(buildingId) {
-  console.log("working");
   t2.fromTo("#guideLine", { opacity: 0 }, { opacity: 1 });
 
   // Show only the selected building's arrow
@@ -1145,7 +1127,6 @@ locations.forEach((location) => {
 
 // For the hide arrow button
 document.getElementById("hideArrow").addEventListener("click", () => {
-  console.log("working");
   document.getElementById("hideArrow").style.display = "none";
 
   t2.fromTo("#guideLine", { opacity: 1 }, { opacity: 0 });
@@ -1773,7 +1754,6 @@ document.getElementById("feedbackBtn").addEventListener("click", () => {
 function showMap() {
   document.querySelectorAll(".hotspot").forEach((hotspot) => {
     hotspot.addEventListener("click", (e) => {
-      console.log("its working");
       const buildingName = e.target.dataset.building;
       showBuildingInfo(buildingName);
     });
