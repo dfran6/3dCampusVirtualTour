@@ -90,7 +90,7 @@ let hidePlaceholder = [];
 
 let fb1Model;
 loader.load(
-  "/glt/land2.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/land2.gltf",
   (gltf) => {
     const model = gltf.scene;
     tree = model.getObjectByName("tree1");
@@ -162,7 +162,7 @@ dloader2.setDecoderConfig({ type: "js" });
 loader2.setDRACOLoader(dloader2);
 
 loader2.load(
-  "/glt/innerFb1.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/innerFb1.gltf",
   (gltf) => {
     const model = gltf.scene;
     model.visible = false;
@@ -187,7 +187,7 @@ loader3.setDRACOLoader(dloader3);
 
 let model1;
 loader3.load(
-  "/glt/backBuildings.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/backBuildings.gltf",
   (gltf) => {
     model1 = gltf.scene;
     model1.visible = false;
@@ -220,7 +220,7 @@ loader4.setDRACOLoader(dloader4);
 
 let model2;
 loader4.load(
-  "/glt/backBuildingsOPTI.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/backBuildingsOPTI.gltf",
   (gltf) => {
     model2 = gltf.scene;
 
@@ -253,7 +253,7 @@ loader5.setDRACOLoader(dloader5);
 
 let model5;
 loader5.load(
-  "/glt/secLoad.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/secLoad.gltf",
   (gltf) => {
     model5 = gltf.scene;
     //library
@@ -283,7 +283,7 @@ dloader6.setDecoderConfig({ type: "js" });
 loader6.setDRACOLoader(dloader6);
 let model6;
 loader6.load(
-  "/glt/thirdLoad.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/thirdLoad.gltf",
   (gltf) => {
     model6 = gltf.scene;
     //BruceP
@@ -325,7 +325,7 @@ dloader7.setDecoderConfig({ type: "js" });
 loader7.setDRACOLoader(dloader7);
 let model7;
 loader7.load(
-  "/glt/fouthLoad.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/fouthLoad.gltf",
   (gltf) => {
     model7 = gltf.scene;
     //fb3,fb2,lta,ltb,Sports
@@ -358,7 +358,7 @@ dloader8.setDecoderConfig({ type: "js" });
 loader8.setDRACOLoader(dloader8);
 let model8;
 loader8.load(
-  "/glt/fifthLoad.gltf",
+  "https://pub-b31e982753184189b0f63c0ce212b73f.r2.dev/glt/fifthLoad.gltf",
   (gltf) => {
     model8 = gltf.scene;
     //extras
